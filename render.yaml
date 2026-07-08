@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: electro-brend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        value: electro-brend-render-production-secret-2026
