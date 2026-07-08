@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Electro Brend — Dombirabod qurilish mollari bozorida joylashgan elektr tovarlar do'koni. Eng sifatli elektr mahsulotlari.">
+    <meta name="keywords" content="electro brend, elektr tovarlar, qurilish mollari, dombirabod, elektr mahsulotlari">
+    <title>Electro Brend — Elektr Tovarlar Do'koni</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ═══════════ LIGHTNING INTRO SCREEN ═══════════ -->
+    <div id="intro-screen">
+        <canvas id="lightning-canvas"></canvas>
+        <div id="intro-logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 100 120" class="bolt-svg">
+                    <polygon points="55,0 20,65 45,65 35,120 80,50 52,50 65,0" fill="url(#boltGrad)"/>
+                    <defs>
+                        <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00d4ff"/>
+                            <stop offset="100%" style="stop-color:#0044ff"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <h1 class="intro-title">ELECTRO BREND</h1>
+            <p class="intro-subtitle">⚡ Elektr Tovarlar Do'koni ⚡</p>
+        </div>
+    </div>
+
+    <!-- ═══════════ MAIN WEBSITE ═══════════ -->
+    <div id="main-site" class="hidden">
+        <!-- Navigation -->
+        <nav id="navbar">
+            <div class="nav-container">
+                <a href="#hero" class="nav-logo">
+                    <svg viewBox="0 0 100 120" class="nav-bolt">
+                        <polygon points="55,0 20,65 45,65 35,120 80,50 52,50 65,0" fill="url(#navBoltGrad)"/>
+                        <defs>
+                            <linearGradient id="navBoltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00d4ff"/>
+                                <stop offset="100%" style="stop-color:#0044ff"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>ELECTRO BREND</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#hero">Bosh sahifa</a></li>
+                    <li><a href="#products">Mahsulotlar</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+                <button id="admin-btn" class="btn-admin" title="Admin Panel">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                    <span>Admin</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menyu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <ul>
+                <li><a href="#hero" onclick="closeMobileMenu()">Bosh sahifa</a></li>
+                <li><a href="#products" onclick="closeMobileMenu()">Mahsulotlar</a></li>
+                <li><a href="#about" onclick="closeMobileMenu()">Biz haqimizda</a></li>
+                <li><a href="#contact" onclick="closeMobileMenu()">Aloqa</a></li>
+                <li><a href="#" id="mobile-admin-btn" onclick="closeMobileMenu(); openAdminLogin()">Admin Panel</a></li>
+            </ul>
+        </div>
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <canvas id="particles-canvas"></canvas>
+            <div class="hero-content">
+                <div class="hero-badge">⚡ Elektr tovarlar dunyosi</div>
+                <h1 class="hero-title">
+                    <span class="line1">ELECTRO</span>
+                    <span class="line2">BREND</span>
+                </h1>
+                <p class="hero-desc">Eng sifatli elektr mahsulotlari — rozetkalar, kabelllar, lyustralar, lampochkalar va boshqa qurilish materiallari.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Mahsulotlarni ko'rish</a>
+                    <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+                </div>
+            </div>
+            <div class="hero-3d-object">
+                <div class="cube-scene">
+                    <div class="cube">
+                        <div class="cube-face front">⚡</div>
+                        <div class="cube-face back">🔌</div>
+                        <div class="cube-face right">💡</div>
+                        <div class="cube-face left">🔋</div>
+                        <div class="cube-face top">⭐</div>
+                        <div class="cube-face bottom">🏠</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats">
+            <div class="stats-container">
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon">📦</div>
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Mahsulotlar</div>
+                </div>
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon">😊</div>
+                    <div class="stat-number" data-count="1200">0</div>
+                    <div class="stat-label">Mamnun mijozlar</div>
+                </div>
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-number" data-count="5">0</div>
+                    <div class="stat-label">Yillik tajriba</div>
+                </div>
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon">🚚</div>
+                    <div class="stat-number" data-count="24">0</div>
+                    <div class="stat-label">Soatda yetkazib berish</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-badge">Mahsulotlar</span>
+                    <h2 class="section-title">Bizning Mahsulotlar</h2>
+                    <p class="section-desc">Eng yuqori sifatli elektr tovarlarini topishingiz mumkin</p>
+                </div>
+                <!-- Category Filter -->
+                <div class="category-filter" id="category-filter">
+                    <button class="filter-btn active" data-category="all">Barchasi</button>
+                </div>
+                <!-- Products Grid -->
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be loaded dynamically -->
+                </div>
+                <div id="no-products" class="no-products hidden">
+                    <div class="no-products-icon">📦</div>
+                    <p>Hozircha mahsulotlar yo'q</p>
+                    <p class="no-products-hint">Admin paneldan mahsulot qo'shing</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="section-badge">Biz haqimizda</span>
+                        <h2 class="section-title">Nima uchun bizni tanlashadi?</h2>
+                        <p class="about-text">Electro Brend — bu Dombirabod qurilish mollari bozorida joylashgan ishonchli elektr tovarlar do'koni. Biz mijozlarimizga eng sifatli va hamyonbop narxlardagi elektr mahsulotlarini taqdim etamiz.</p>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="feature-icon">✅</div>
+                                <div>
+                                    <h4>Sifat kafolati</h4>
+                                    <p>Barcha mahsulotlar sertifikatlangan</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">💰</div>
+                                <div>
+                                    <h4>Hamyonbop narxlar</h4>
+                                    <p>Eng past narxlar va maxsus chegirmalar</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">🚀</div>
+                                <div>
+                                    <h4>Tezkor yetkazib berish</h4>
+                                    <p>Buyurtmangizni tez yetkazamiz</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">🛡️</div>
+                                <div>
+                                    <h4>Xavfsiz xarid</h4>
+                                    <p>To'liq himoyalangan xarid jarayoni</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="about-3d-card">
+                            <div class="card-inner">
+                                <div class="card-front">
+                                    <div class="card-glow"></div>
+                                    <svg viewBox="0 0 100 120" class="card-bolt">
+                                        <polygon points="55,0 20,65 45,65 35,120 80,50 52,50 65,0" fill="url(#cardBoltGrad)"/>
+                                        <defs>
+                                            <linearGradient id="cardBoltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" style="stop-color:#00d4ff"/>
+                                                <stop offset="100%" style="stop-color:#0044ff"/>
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                    <h3>ELECTRO BREND</h3>
+                                    <p>Premium sifat</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-badge">Aloqa</span>
+                    <h2 class="section-title">Biz bilan bog'laning</h2>
+                    <p class="section-desc">Savollaringiz bormi? Biz bilan bog'laning!</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-card" data-tilt>
+                        <div class="contact-icon">📞</div>
+                        <h3>Telefon raqamlar</h3>
+                        <a href="tel:+998648690403" class="contact-link">+998 64 869 04 03</a>
+                        <a href="tel:+998930744994" class="contact-link">+998 93 074 49 94</a>
+                    </div>
+                    <div class="contact-card" data-tilt>
+                        <div class="contact-icon">✈️</div>
+                        <h3>Telegram</h3>
+                        <a href="https://t.me/Electro_brend" target="_blank" class="contact-link">@Electro_brend</a>
+                    </div>
+                    <div class="contact-card" data-tilt>
+                        <div class="contact-icon">📍</div>
+                        <h3>Manzil</h3>
+                        <p class="contact-address">Dombirabod qurilish mollari bozori</p>
+                        <p class="contact-address">Улица Гавхар 86</p>
+                    </div>
+                    <div class="contact-card" data-tilt>
+                        <div class="contact-icon">🕐</div>
+                        <h3>Ish vaqti</h3>
+                        <p class="contact-address">Dushanba — Shanba</p>
+                        <p class="contact-address">08:00 — 18:00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <div class="footer-container">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <svg viewBox="0 0 100 120" class="footer-bolt">
+                                <polygon points="55,0 20,65 45,65 35,120 80,50 52,50 65,0" fill="url(#footerBoltGrad)"/>
+                                <defs>
+                                    <linearGradient id="footerBoltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00d4ff"/>
+                                        <stop offset="100%" style="stop-color:#0044ff"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <span>ELECTRO BREND</span>
+                        </div>
+                        <p>Eng sifatli elektr tovarlar do'koni</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Tezkor havolalar</h4>
+                        <a href="#hero">Bosh sahifa</a>
+                        <a href="#products">Mahsulotlar</a>
+                        <a href="#about">Biz haqimizda</a>
+                        <a href="#contact">Aloqa</a>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Aloqa ma'lumotlari</h4>
+                        <p>📞 +998 64 869 04 03</p>
+                        <p>📞 +998 93 074 49 94</p>
+                        <p>✈️ @Electro_brend</p>
+                        <p>📍 Dombirabod, Улица Гавхар 86</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Electro Brend. Barcha huquqlar himoyalangan.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ═══════════ ADMIN LOGIN MODAL ═══════════ -->
+    <div id="admin-login-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeAdminLogin()"></div>
+        <div class="modal-content admin-login-box">
+            <button class="modal-close" onclick="closeAdminLogin()">&times;</button>
+            <div class="admin-login-icon">🔐</div>
+            <h2>Admin Panel</h2>
+            <p>Mahsulotlarni boshqarish uchun kiring</p>
+            <form id="admin-login-form" onsubmit="handleAdminLogin(event)">
+                <div class="form-group">
+                    <label for="admin-password">Parol:</label>
+                    <input type="password" id="admin-password" placeholder="Parolni kiriting" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Kirish</button>
+                <p id="login-error" class="error-text hidden">Noto'g'ri parol!</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ═══════════ ADMIN PANEL ═══════════ -->
+    <div id="admin-panel" class="modal hidden">
+        <div class="modal-overlay" onclick="closeAdminPanel()"></div>
+        <div class="modal-content admin-panel-content">
+            <button class="modal-close" onclick="closeAdminPanel()">&times;</button>
+            <div class="admin-header">
+                <h2>⚡ Admin Panel</h2>
+                <div class="admin-actions">
+                    <button class="btn btn-primary" onclick="openAddProduct()">+ Mahsulot qo'shish</button>
+                    <button class="btn btn-outline btn-sm" onclick="openChangePassword()">🔑 Parolni o'zgartirish</button>
+                    <button class="btn btn-danger btn-sm" onclick="adminLogout()">Chiqish</button>
+                </div>
+            </div>
+            <div class="admin-products" id="admin-products-list">
+                <!-- Admin products list -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════ ADD/EDIT PRODUCT MODAL ═══════════ -->
+    <div id="product-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content product-form-content">
+            <button class="modal-close" onclick="closeProductModal()">&times;</button>
+            <h2 id="product-modal-title">Mahsulot qo'shish</h2>
+            <form id="product-form" onsubmit="handleProductSubmit(event)">
+                <input type="hidden" id="product-id">
+                <div class="form-group">
+                    <label for="product-name">Mahsulot nomi *</label>
+                    <input type="text" id="product-name" placeholder="Masalan: LED Lampochka 12W" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="product-price">Narxi (so'm) *</label>
+                        <input type="number" id="product-price" placeholder="25000" required min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="product-old-price">Eski narx (so'm)</label>
+                        <input type="number" id="product-old-price" placeholder="30000" min="0">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="product-category">Kategoriya *</label>
+                    <input type="text" id="product-category" placeholder="Masalan: Lampochkalar" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-desc">Tavsif</label>
+                    <textarea id="product-desc" rows="3" placeholder="Mahsulot haqida qisqacha ma'lumot"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="product-image">Mahsulot rasmi</label>
+                    <div class="image-upload-area" id="image-upload-area" onclick="document.getElementById('product-image').click()">
+                        <input type="file" id="product-image" accept="image/*" onchange="handleImageUpload(event)" hidden>
+                        <div id="image-preview" class="image-preview">
+                            <div class="upload-placeholder">
+                                <span class="upload-icon">📷</span>
+                                <p>Rasm yuklash uchun bosing</p>
+                                <p class="upload-hint">JPG, PNG, WEBP — max 5MB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="product-featured">
+                        <span>Tavsiya etilgan mahsulot</span>
+                    </label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeProductModal()">Bekor qilish</button>
+                    <button type="submit" class="btn btn-primary">Saqlash</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ═══════════ CHANGE PASSWORD MODAL ═══════════ -->
+    <div id="password-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeChangePassword()"></div>
+        <div class="modal-content admin-login-box">
+            <button class="modal-close" onclick="closeChangePassword()">&times;</button>
+            <h2>🔑 Parolni o'zgartirish</h2>
+            <form id="password-form" onsubmit="handleChangePassword(event)">
+                <div class="form-group">
+                    <label for="current-pass">Joriy parol:</label>
+                    <input type="password" id="current-pass" required>
+                </div>
+                <div class="form-group">
+                    <label for="new-pass">Yangi parol:</label>
+                    <input type="password" id="new-pass" required minlength="4">
+                </div>
+                <div class="form-group">
+                    <label for="confirm-pass">Yangi parolni tasdiqlang:</label>
+                    <input type="password" id="confirm-pass" required minlength="4">
+                </div>
+                <button type="submit" class="btn btn-primary full-width">O'zgartirish</button>
+                <p id="password-error" class="error-text hidden"></p>
+                <p id="password-success" class="success-text hidden">Parol muvaffaqiyatli o'zgartirildi!</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ═══════════ PRODUCT DETAIL MODAL ═══════════ -->
+    <div id="product-detail-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeProductDetail()"></div>
+        <div class="modal-content product-detail-content">
+            <button class="modal-close" onclick="closeProductDetail()">&times;</button>
+            <div id="product-detail-body">
+                <!-- Filled dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "prod_default_1",
+    "name": "LED Lampochka 12W",
+    "price": 15000,
+    "oldPrice": 20000,
+    "category": "Lampochkalar",
+    "description": "Yuqori sifatli LED lampochka, 12 vatt, oq rang, 6500K. Uzoq muddat xizmat qiladi.",
+    "image": "",
+    "featured": true,
+    "createdAt": 1783449409496
+  },
+  {
+    "id": "prod_default_2",
+    "name": "Elektr rozetka 2-portli",
+    "price": 25000,
+    "oldPrice": 0,
+    "category": "Rozetkalar",
+    "description": "Sifatli plastik korpusli 2 portli elektr rozetka. Xavfsizlik himoyasi bilan.",
+    "image": "",
+    "featured": false,
+    "createdAt": 1783449409496
+  },
+  {
+    "id": "prod_default_3",
+    "name": "Elektr kabel 2.5mm (1m)",
+    "price": 8000,
+    "oldPrice": 10000,
+    "category": "Kabellar",
+    "description": "Mis simli elektr kabel, 2.5mm kesimi. 1 metrdan sotiladi.",
+    "image": "",
+    "featured": true,
+    "createdAt": 1783449409496
+  },
+  {
+    "id": "prod_default_4",
+    "name": "Lyustra 5 shoxli",
+    "price": 350000,
+    "oldPrice": 450000,
+    "category": "Lyustralar",
+    "description": "Zamonaviy dizaynli 5 shoxli lyustra. Har qanday xonaga mos.",
+    "image": "",
+    "featured": true,
+    "createdAt": 1783449409496
+  },
+  {
+    "id": "prod_default_5",
+    "name": "Avtomatik o'chirish kaliti 16A",
+    "price": 35000,
+    "oldPrice": 0,
+    "category": "Kalitlar",
+    "description": "Sifatli avtomatik kalit, 16 Amper, bir fazali. Xavfsizlik uchun.",
+    "image": "",
+    "featured": false,
+    "createdAt": 1783449409496
+  },
+  {
+    "id": "prod_default_6",
+    "name": "Elektr lenta LED (5m)",
+    "price": 65000,
+    "oldPrice": 80000,
+    "category": "LED Lentalar",
+    "description": "5 metrlik LED lenta, pultli, 16 rangda ishlaydi. Dekorativ yoritish uchun.",
+    "image": "",
+    "featured": true,
+    "createdAt": 1783449409496
+  }
+]
